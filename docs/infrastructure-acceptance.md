@@ -9,10 +9,17 @@ No secrets, tokens, or private data are recorded here.
 - [x] Machine account created by Heisenberg, 2026-12-25 (Asia/Shanghai)
 - [x] Login saved in Secure Vault; connector OAuth authorized as `smaltine`
 - [x] Connector `get_me` returns `smaltine`
-- [ ] Repository `smaltine-home` created
-- [ ] Files pushed in one commit and read back via `get_file_contents`
-- [ ] Commit listed via `list_commits` and matches the push
-- [ ] GitHub Actions acceptance workflow completes successfully
+- [x] Muse GitHub App installed on `smaltine`, All repositories
+      (permissions: code/issues/pull requests read-write, metadata read-only;
+      no repository-creation or workflows permission)
+- [x] Public repository `smaltine-home` created 2026-12-25
+      (via browser as `smaltine`, since the App cannot create repositories)
+- [x] README and this record pushed via the connector in one commit
+      (`8b7b46e`) and read back via `get_file_contents`, sizes match local
+- [x] Commit listed via `list_commits` and matches the push
+- [x] Actions workflow added via browser (App lacks workflows permission);
+      first run succeeded 2026-12-25:
+      https://github.com/smaltine/smaltine-home/actions/runs/51730012327
 - [ ] (Later) Private-repo push/clone check and GHCR push/pull digest match
 
 ## Cloudflare
