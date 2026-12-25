@@ -1,0 +1,21 @@
+name: acceptance
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-home:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify home files exist
+        run: |
+          test -f README.md
+          test -f docs/infrastructure-acceptance.md
+          grep -q "Smaltine" README.md
+          echo "smaltine-home acceptance OK"
